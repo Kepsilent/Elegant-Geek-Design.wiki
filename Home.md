@@ -50,11 +50,10 @@ EGD v1.1「设计系统本体」
 - 完整便携包：Elegant_Geek_Design_v1.1.zip（一键解压，含文档 + 核心文件（组件）+ 全部 demo 预览）
 - 单独下载：核心文件（组件 dart）+ demo 预览（html）+ 核心文档（md）
 - 第三方附加：
-霞鹜文楷 LXGW WenKai
-https://github.com/lxgw/LxgwWenKai
-
-Lucide Icons
-https://lucide.dev
+  - 霞鹜文楷 LXGW WenKai
+    https://github.com/lxgw/LxgwWenKai
+  - Lucide Icons
+    https://lucide.dev
 
 ---
 
@@ -63,11 +62,10 @@ EGD v1.1 "Design System Core"
 - Portable bundle: Elegant_Geek_Design_v1.1.zip (unzip once: docs + core files (modules) + all demo previews)
 - Individual files: core files (module dart) + demo previews (html) + core docs (md)
 - Third-party add-ons:
-LXGW WenKai
-https://github.com/lxgw/LxgwWenKai
-
-Lucide Icons
-https://lucide.dev
+  - LXGW WenKai
+    https://github.com/lxgw/LxgwWenKai
+  - Lucide Icons
+    https://lucide.dev
 ```
 
 ## 5. 第三方约定
@@ -127,11 +125,10 @@ EGD v1.1「设计系统本体」
 - 完整便携包：Elegant_Geek_Design_v1.1.zip（一键解压，含文档 + 核心文件（组件）+ 全部 demo 预览）
 - 单独下载：核心文件（组件 dart）+ demo 预览（html）+ 核心文档（md）
 - 第三方附加：
-霞鹜文楷 LXGW WenKai
-https://github.com/lxgw/LxgwWenKai
-
-Lucide Icons
-https://lucide.dev
+  - 霞鹜文楷 LXGW WenKai
+    https://github.com/lxgw/LxgwWenKai
+  - Lucide Icons
+    https://lucide.dev
 
 ---
 
@@ -140,11 +137,10 @@ EGD v1.1 "Design System Core"
 - Portable bundle: Elegant_Geek_Design_v1.1.zip (unzip once: docs + core files (modules) + all demo previews)
 - Individual files: core files (module dart) + demo previews (html) + core docs (md)
 - Third-party add-ons:
-LXGW WenKai
-https://github.com/lxgw/LxgwWenKai
-
-Lucide Icons
-https://lucide.dev
+  - LXGW WenKai
+    https://github.com/lxgw/LxgwWenKai
+  - Lucide Icons
+    https://lucide.dev
 ```
 
 ## 5. Third-Party Policy
