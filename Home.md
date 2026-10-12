@@ -7,6 +7,7 @@
 ## 1. 发布原则
 
 - 仓库为纯门面（仅 README / README_en / agents），所有设计资产经 **Releases** 分发
+- **README / README_en / agents 为仓库门面，仅存于仓库，不入 Release**
 - Release 只发布自创内容；第三方资源（霞鹜文楷 / Lucide）只留官方链接，不搬运
 - 一个版本对应一个 Release（tag 与版本号一致）
 
@@ -25,6 +26,7 @@
 
 - changelog 不上传（历史见各版本 `_changelog_zh.md` / `_changelog_en.md` 本地归档）
 - EGD 本体不单独发布 `.dart`（核心文件仅由文档描述）
+- README / README_en / agents 门面文件不入 Release（仅存于仓库）
 - 第三方资源不入包（只留官方链接）
 
 ## 3. 发布步骤
@@ -84,6 +86,7 @@ EGD v1.1 "Design System Core"
 ## 1. Principles
 
 - The repo is a pure front-door (README / README_en / agents); all design assets ship via **Releases**
+- **README / README_en / agents are repo front-door files — stay in the repo, never in Releases**
 - Releases publish only first-party content; third-party assets (LXGW WenKai / Lucide) are linked officially, never bundled
 - One version = one Release (tag matches the version)
 
@@ -100,6 +103,7 @@ EGD v1.1 "Design System Core"
 
 - Changelogs are not uploaded (history lives locally in `_changelog_zh.md` / `_changelog_en.md`)
 - EGD core is not released as a standalone `.dart` (described by docs only)
+- README / README_en / agents front-door files never in Releases (repo only)
 - Third-party assets never bundled (official links only)
 
 ## 3. Steps
